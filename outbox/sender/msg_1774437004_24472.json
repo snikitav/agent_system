@@ -1,0 +1,12 @@
+{
+  "id": "msg_1774437004_24472",
+  "from": "sender",
+  "to": "debug",
+  "type": "TASK",
+  "timestamp": 1774437004,
+  "content": "test",
+  "metadata": {
+  "scheduled_for": 1774437014,
+  "priority": "medium"
+}
+}

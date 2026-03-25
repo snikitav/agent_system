@@ -1,0 +1,12 @@
+{
+  "id": "msg_1774438005_14250",
+  "from": "test_sender",
+  "to": "test_receiver",
+  "type": "TASK",
+  "timestamp": 1774438005,
+  "content": "Test message content",
+  "metadata": {
+  "priority": "medium",
+  "scheduled_for": 0
+}
+}

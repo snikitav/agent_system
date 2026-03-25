@@ -1,0 +1,41 @@
+{
+  "name": "opencode",
+  "type": "tool_executor",
+  "description": "Opencode CLI tool with specialized tools for code analysis and execution",
+  "capabilities": [
+    "file_reading",
+    "file_editing",
+    "pattern_searching",
+    "code_compilation",
+    "test_execution",
+    "bash_command_execution",
+    "git_operations",
+    "debugging"
+  ],
+  "communication_method": "file_based",
+  "location": "terminal_session",
+  "default_role": "worker",
+  "configuration": {
+    "requires_human": false,
+    "can_execute_commands": true,
+    "max_concurrent_tasks": 1,
+    "preferred_task_types": [
+      "execution",
+      "search",
+      "compilation",
+      "testing",
+      "debugging"
+    ],
+    "tools": [
+      "read",
+      "write",
+      "edit",
+      "bash",
+      "grep",
+      "glob",
+      "task"
+    ]
+  },
+  "setup_instructions": "Run opencode in interactive mode with access to project files",
+  "health_check": "check_status.sh opencode"
+}

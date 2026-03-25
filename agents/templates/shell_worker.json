@@ -1,0 +1,37 @@
+{
+  "name": "shell_worker",
+  "type": "shell_executor",
+  "description": "Generic shell worker for executing bash commands and scripts",
+  "capabilities": [
+    "bash_command_execution",
+    "file_operations",
+    "process_management",
+    "system_monitoring",
+    "data_processing",
+    "network_operations"
+  ],
+  "communication_method": "file_based",
+  "location": "terminal_session",
+  "default_role": "worker",
+  "configuration": {
+    "requires_human": false,
+    "can_execute_commands": true,
+    "max_concurrent_tasks": 2,
+    "preferred_task_types": [
+      "execution",
+      "monitoring",
+      "data_processing",
+      "system_operations"
+    ],
+    "allowed_commands": [
+      "bash",
+      "python",
+      "node",
+      "git",
+      "docker",
+      "system_commands"
+    ]
+  },
+  "setup_instructions": "Run in terminal with appropriate permissions",
+  "health_check": "check_status.sh shell_worker"
+}

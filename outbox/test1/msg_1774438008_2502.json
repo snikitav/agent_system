@@ -1,0 +1,14 @@
+{
+  "id": "msg_1774438008_2502",
+  "from": "test1",
+  "to": "test2",
+  "type": "RESULT",
+  "timestamp": 1774438008,
+  "content": "Result with metadata",
+  "metadata": {
+  "duration": 5.2,
+  "success": true,
+  "priority": "medium",
+  "scheduled_for": 0
+}
+}

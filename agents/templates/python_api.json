@@ -1,0 +1,38 @@
+{
+  "name": "python_api",
+  "type": "api_client",
+  "description": "Python-based agent for programmatic task execution and API integration",
+  "capabilities": [
+    "python_scripting",
+    "api_integration",
+    "data_analysis",
+    "web_scraping",
+    "json_processing",
+    "database_operations",
+    "automation"
+  ],
+  "communication_method": "file_based",
+  "location": "python_process",
+  "default_role": "worker",
+  "configuration": {
+    "requires_human": false,
+    "can_execute_commands": true,
+    "max_concurrent_tasks": 5,
+    "preferred_task_types": [
+      "data_processing",
+      "api_calls",
+      "automation",
+      "analysis"
+    ],
+    "python_version": "3.8+",
+    "libraries": [
+      "requests",
+      "pandas",
+      "numpy",
+      "sqlalchemy",
+      "beautifulsoup4"
+    ]
+  },
+  "setup_instructions": "Run Python script that monitors inbox and processes messages",
+  "health_check": "check_status.sh python_api"
+}

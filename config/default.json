@@ -1,0 +1,44 @@
+{
+  "system": {
+    "message_ttl_seconds": 3600,
+    "max_message_size_kb": 1024,
+    "cleanup_interval_seconds": 300,
+    "default_agent_timeout_seconds": 60,
+    "scheduler_interval_seconds": 60,
+    "max_scheduled_days": 30
+  },
+  "paths": {
+    "inbox": "inbox",
+    "outbox": "outbox", 
+    "archive": "archive",
+    "status": "status",
+    "logs": "logs",
+    "sessions": "sessions",
+    "scripts": "scripts",
+    "scheduled": "scheduled"
+  },
+  "message_types": [
+    "TASK",
+    "RESULT", 
+    "ERROR",
+    "STATUS",
+    "CONTROL",
+    "HEARTBEAT"
+  ],
+  "priorities": {
+    "levels": ["critical", "high", "medium", "low", "default"],
+    "default": "medium",
+    "weights": {
+      "critical": 100,
+      "high": 75,
+      "medium": 50,
+      "low": 25,
+      "default": 50
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s [%(levelname)s] %(agent)s: %(message)s",
+    "max_log_size_mb": 10
+  }
+}

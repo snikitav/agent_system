@@ -1,0 +1,30 @@
+{
+  "name": "claude",
+  "type": "llm_assistant",
+  "description": "Claude AI assistant with terminal access and reasoning capabilities",
+  "capabilities": [
+    "reasoning",
+    "code_analysis",
+    "problem_decomposition",
+    "task_orchestration",
+    "natural_language_processing",
+    "bash_command_execution",
+    "file_system_access"
+  ],
+  "communication_method": "file_based",
+  "location": "terminal_session",
+  "default_role": "orchestrator",
+  "configuration": {
+    "requires_human": false,
+    "can_execute_commands": true,
+    "max_concurrent_tasks": 3,
+    "preferred_task_types": [
+      "analysis",
+      "planning",
+      "coordination",
+      "research"
+    ]
+  },
+  "setup_instructions": "Run Claude in a terminal with filesystem access",
+  "health_check": "check_status.sh claude"
+}
